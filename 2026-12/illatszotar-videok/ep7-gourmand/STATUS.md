@@ -1,0 +1,9 @@
+# Ep7 – gourmand
+
+Állapot: KÉSZ_NINCS_ÜTEMEZVE. Senki nem ütemezte, még nem ment ki. Frissítve: 2026-12-16 este.
+
+- Fájl: `ep7_logo.mp4` (1080x1920, ~43 mp, hanggal, 26 MB). Az 1. képkocka a thumbnail: logó és cím a középső sávban, felül/alul üres sáv. Helyi példány: `Social\videok\edukativ\illatszotar-7-gourmand_2026-12-16_logo.mp4`, logó nélküli: `..._logo-nelkul.mp4`.
+- Típus: edukatív. Nincs kupon, nincs #reklám, nincs SUPERZ. AI-jelölés kell (platformkapcsoló, a szövegben nincs).
+- Poszt: TikTok, Facebook reel, Pinterest, YouTube Shorts. Instagram nincs (fiók letiltva). A szöveg a `caption.txt`-ben van.
+- Ütemezést a központi ütemező chat intézi (egyszerre csak egy chat ütemez).
+- Nyitott: kiejtés-ellenőrzés Rékával (külföldi szavak), Pinterest AI-jelölés kézzel.
