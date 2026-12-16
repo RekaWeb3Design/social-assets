@@ -3,7 +3,7 @@
 **Státusz: NINCS ÜTEMEZVE.** Elkészült 2026-12-16 este, még egyik csatornára sem került ki. Ütemezni egyszerre csak egy chat ütemez (lásd NEM-POSZTOLT.md).
 
 - Fájl: `wood_3szoban_v1.mp4` (1080x1920, 24 fps, hanggal), borító: `wood_borito_v1.jpg` (az első képkocka, kupon nélkül)
-- Zene: Calm Meditation - AtlasAudio (Pixabay, https://pixabay.com/music/meditationspiritual-calm-meditation-635573/); ELŐZETES kiosztás, Réka még nem hagyta jóvá
+- Zene: Calm Meditation - AtlasAudio (Pixabay, https://pixabay.com/music/meditationspiritual-calm-meditation-635573/); jóváhagyva (Réka, 12-16 21:38)
 - Hang: ElevenLabs "Réka Víg" (HwcSZcZXE2yOxBHyzwCE), eleven_v4, egy generálás
 - Típus: oktató sorozat, kupon / #reklám / SUPERZ nélkül, UTM csatornánként (?utm_source=yt / tt / pin)
 - AI-jelölés: csak a platform kapcsolójával

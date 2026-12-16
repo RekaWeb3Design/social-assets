@@ -1,10 +1,10 @@
 # Illatatlasz: elkészült, de még NEM posztolt videók
 
-Utolsó frissítés: 2026-12-16 este. Ez a lista a "mit kell még kezelni" forrása. Aki ütemez egy videót, itt és a projekt `claude/social-video-sor-nem-posztolt.md` dokumentumában átírja a státuszát.
+Utolsó frissítés: 2026-12-16 21:40. Réka mindent jóváhagyott (videók, szkriptek, zenék), de egyelőre NEM ütemezünk: csak tárolva vannak. Ütemezés csak Réka külön kérésére.
 
 Szabály: posztokat egyszerre csak EGY chat ütemez. Ütemezés előtt olvasd el: `claude/00-HELYI-UTAK.md`, `claude/social-szabalyok-osszefoglalo.md`, a legfrissebb `social-atadas-…` doksit, és a `claude/social-video-sor-nem-posztolt.md` dokumentumot.
 
-| # | Videó | Mappa | Zene (Pixabay, előzetes) | Státusz |
+| # | Videó | Mappa | Zene (Pixabay, jóváhagyva) | Státusz |
 |---|-------|-------|---------------------------|---------|
 | 1 | Gyümölcsös illatok II. | `illatatlasz-2026-12-16-fruit2-3szoban/` | Inspiring Travel Acoustic, Loka_music | NINCS ÜTEMEZVE |
 | 2 | Fehér virágok | `illatatlasz-2026-12-16-white-3szoban/` | Soft Piano, NastelBom | NINCS ÜTEMEZVE |
