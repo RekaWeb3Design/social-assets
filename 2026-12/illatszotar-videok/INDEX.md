@@ -20,3 +20,6 @@ Ep1, ep2, ep3 kint van vagy ütemezve; fájljuk a helyi gépen: `Social\videok\e
 1. Mappa: `epN-<slug>/`, benne `epN_logo.mp4` (1080x1920, logóval az 1. képkockától) és `caption.txt`.
 2. `STATUS.md` a mappában: állapot, csatornák, azonosítók, nyitott teendők.
 3. Sor ebbe az INDEX-be és a projekt-doksiba (`claude/social-videok-allapot.md`).
+
+## Illatjegyek három-három szóban (külön sorozat)
+9 kész, még nem posztolt videó: lásd `2026-12/NEM-POSZTOLT.md` (állapot: KÉSZ_NINCS_ÜTEMEZVE), részletek a projekt `claude/social-3szoban-sorozat-nem-posztolt.md` dokumentumában.
